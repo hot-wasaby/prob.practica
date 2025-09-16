@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2020,
+    "fuelConsumption": 6.5,
+    "engineType": "Petrol",
+    "price": 15000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCEdQL2TKCZAJb7mcGV71LE_iEEM5-7pZp2A&s"
+  },
+  {
+    "id": 2,
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2019,
+    "fuelConsumption": 7.0,
+    "engineType": "Petrol",
+    "price": 14000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHLSzNf58zo2obogYJd8RI8NWxkwbOkmZnQ&s"
+  },
+  {
+    "id": 3,
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2021,
+    "fuelConsumption": 5.8,
+    "engineType": "Diesel",
+    "price": 16000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm4AusvEE43C-mKMOvMvYO6MTEPC-btywwBA&s"
+  },
+  {
+    "id": 4,
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2022,
+    "fuelConsumption": 8.0,
+    "engineType": "Petrol",
+    "price": 35000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn0yv9Bmv7bVAaQnyDC6n_lcOOcqNBK5JbJg&s"
+  },
+  {
+    "id": 5,
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2021,
+    "fuelConsumption": 7.5,
+    "engineType": "Diesel",
+    "price": 40000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaWUNS5nBMVAPhqm03uqfP4IYk8AVCYZimdw&s"
+  },
+  {
+    "id": 6,
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2020,
+    "fuelConsumption": 6.2,
+    "engineType": "Petrol",
+    "price": 32000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPd0ijITA3isC5cGkDG4RHiWDwOCtVrqRLsg&s"
+  },
+  {
+    "id": 7,
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2019,
+    "fuelConsumption": 5.5,
+    "engineType": "Diesel",
+    "price": 18000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoAy0ibyIK921wAlK-57I7yxlkaUVukp4oNA&s"
+  },
+  {
+    "id": 8,
+    "brand": "Nissan",
+    "model": "Qashqai",
+    "year": 2021,
+    "fuelConsumption": 6.8,
+    "engineType": "Petrol",
+    "price": 22000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKWfQlWtBB1pgPaPEE9ps7vPLhASv72hYjZQ&s"
+  },
+  {
+    "id": 9,
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2022,
+    "fuelConsumption": 7.2,
+    "engineType": "Hybrid",
+    "price": 25000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPCdS3sbgCRzze9Y8WjX_uw0dypoT5rnvXOg&s"
+  },
+  {
+    "id": 10,
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2020,
+    "fuelConsumption": 6.9,
+    "engineType": "Petrol",
+    "price": 21000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNzineo_WwZUzZn2U0CNXOUSSTUlHMn9tbA&s"
+  }
+]
